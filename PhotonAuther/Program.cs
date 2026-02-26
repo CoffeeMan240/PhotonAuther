@@ -9,6 +9,6 @@ builder.Services.AddHttpLogging(logging =>
 var app = builder.Build();
 app.UseHttpLogging();
 
-app.MapGet("/", () => "{ \"ResultCode\": 1 }");
+app.MapPost("/", () => "{ \"ResultCode\": 1 }");
 
 app.Run();

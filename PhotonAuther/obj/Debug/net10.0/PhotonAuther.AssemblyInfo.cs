@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PhotonAuther")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+27f5eefa848c49e20e6dbfeec76142811ec9097b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c207c7b4046ef5553a2e11e64b520d511023afd")]
 [assembly: System.Reflection.AssemblyProductAttribute("PhotonAuther")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PhotonAuther")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
